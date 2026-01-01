@@ -1,0 +1,101 @@
+id,text,label
+1,I love this movie,positive
+2,This film is amazing,positive
+3,The acting was brilliant,positive
+4,Great storyline and direction,positive
+5,I enjoyed every moment,positive
+6,Excellent movie experience,positive
+7,Very entertaining film,positive
+8,Superb performance by actors,positive
+9,This movie made me happy,positive
+10,Wonderful cinematography,positive
+11,The product quality is excellent,positive
+12,Very satisfied with the purchase,positive
+13,Happy with the service,positive
+14,Fast delivery and good quality,positive
+15,Worth the money,positive
+16,Customer support was helpful,positive
+17,I like this product,positive
+18,Good value for money,positive
+19,Highly recommended product,positive
+20,Overall great experience,positive
+21,I hate this movie,negative
+22,This film is terrible,negative
+23,Worst movie I have seen,negative
+24,Very boring storyline,negative
+25,Poor acting and direction,negative
+26,I did not like the movie,negative
+27,Waste of time watching this,negative
+28,Very disappointing film,negative
+29,The movie was too slow,negative
+30,Bad experience overall,negative
+31,The product quality is poor,negative
+32,Not satisfied with the purchase,negative
+33,Worst product ever,negative
+34,Very bad experience,negative
+35,The item was damaged,negative
+36,Customer service was rude,negative
+37,I dislike this product,negative
+38,Not worth the money,negative
+39,Very unhappy with the service,negative
+40,Completely disappointed,negative
+41,I really enjoyed this movie,positive
+42,The movie was fun to watch,positive
+43,Amazing visual effects,positive
+44,Fantastic direction,positive
+45,The soundtrack was awesome,positive
+46,Actors did a great job,positive
+47,I would watch it again,positive
+48,The story was engaging,positive
+49,Loved the characters,positive
+50,Best movie of the year,positive
+51,The service exceeded my expectations,positive
+52,Everything was perfect,positive
+53,I am happy with this product,positive
+54,Good customer experience,positive
+55,Smooth and easy to use,positive
+56,The quality is impressive,positive
+57,Five stars from me,positive
+58,Works exactly as expected,positive
+59,Very pleased with the result,positive
+60,Would recommend to others,positive
+61,I regret watching this movie,negative
+62,The movie was confusing,negative
+63,Too many flaws in the story,negative
+64,The acting was weak,negative
+65,I fell asleep watching it,negative
+66,Not entertaining at all,negative
+67,Very dull and boring,negative
+68,The plot made no sense,negative
+69,Not my type of movie,negative
+70,Extremely disappointing,negative
+71,The product stopped working,negative
+72,Poor build quality,negative
+73,Not useful at all,negative
+74,I want a refund,negative
+75,The item arrived late,negative
+76,Very low quality material,negative
+77,Does not work as described,negative
+78,I am unhappy with this product,negative
+79,Customer support did not respond,negative
+80,Totally waste of money,negative
+81,Absolutely loved this experience,positive
+82,The service was excellent,positive
+83,Everything worked smoothly,positive
+84,Very friendly support team,positive
+85,I am impressed with the quality,positive
+86,The experience was wonderful,positive
+87,Top-notch performance,positive
+88,Very reliable product,positive
+89,Great design and usability,positive
+90,Extremely satisfied,positive
+91,This movie was painful to watch,negative
+92,I did not enjoy the experience,negative
+93,The quality was disappointing,negative
+94,Very frustrating experience,negative
+95,The product failed quickly,negative
+96,Not recommended at all,negative
+97,I am very dissatisfied,negative
+98,The service was terrible,negative
+99,Big disappointment,negative
+100,Awful experience overall,negative
